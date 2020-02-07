@@ -1,0 +1,23 @@
+# STM32
+
+[TOC]
+
+## STM32H7
+
+### 使用STM32 Cube 初始化 lwip的細節
+
+我用NUCLEO H743ZI 來測試
+
+![image-20200207103209621](pic/STM32/image-20200207103209621.png)
+
+
+
+![image-20200207103256174](pic/STM32/image-20200207103256174.png)
+
+
+
+![image-20200207103531942](pic/STM32/image-20200207103531942.png)
+
+
+
+# [Home](./Home)

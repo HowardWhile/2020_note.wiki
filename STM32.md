@@ -4,7 +4,7 @@
 
 ## STM32H7
 
-### 使用STM32 Cube 初始化 lwip的細節
+### 使用STM32Cube初始化lwip的細節
 
 #### 沒有FreeRTOS
 
@@ -150,8 +150,20 @@ void MX_LWIP_Init(void)
 
 #### 有FreeRTOS
 
+![image-20200207115828982](pic/STM32/image-20200207115828982.png)
 
+啟動之後
 
+就不用補上MX_LWIP_Process()
 
+但在產生程式碼前記得要手動將Ethernet global的中斷打開
+
+![image-20200207114908164](pic/STM32/image-20200207114908164.png)
+
+---
+
+FreeRTOS啟動後產生出來的<project>/LWIP/App/lwip.c有包含IP設定的初始化，USER CODE BEGIN 3的部分就不需要再增加程式了
+
+版本庫紀錄https://bitbucket.org/HowardCheng/lwip_init_note/src/FreeRTOS/
 
 # [Home](./Home)

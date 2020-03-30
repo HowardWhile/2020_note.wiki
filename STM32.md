@@ -166,4 +166,8 @@ FreeRTOS啟動後產生出來的<project>/LWIP/App/lwip.c有包含IP設定的初
 
 版本庫紀錄https://bitbucket.org/HowardCheng/lwip_init_note/src/FreeRTOS/
 
+## makefile
+
+https://www.cnblogs.com/RegressionWorldLine/p/11900740.html
+
 # [Home](./Home)

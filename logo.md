@@ -1,0 +1,1 @@
+![logo_small](pic/logo/logo_small.jpg)![logo_small](pic/logo/logo_small.png)![logo](pic/logo/logo.png)

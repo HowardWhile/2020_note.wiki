@@ -16,6 +16,8 @@
 
 [gcc](./gcc)
 
+[chart](./chart)
+
 ---
 
 [logo](./logo)

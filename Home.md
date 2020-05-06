@@ -18,6 +18,8 @@
 
 [chart](./chart)
 
+[windows driver](./windows_driver)
+
 ---
 
 [logo](./logo)

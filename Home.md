@@ -20,6 +20,8 @@
 
 [windows driver](./windows_driver)
 
+[gitea](./gitea)
+
 ---
 
 [logo](./logo)

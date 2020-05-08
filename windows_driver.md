@@ -6,6 +6,10 @@
 
 https://eeepage.info/windows-driver-notes/
 
+https://www.twblogs.net/a/5b7e2e342b7177683855c411
+
+
+
 ### 先架環境
 
 https://eeepage.info/windows-env/
@@ -46,8 +50,23 @@ Driver的程式進入點不是main()，而是DriverEntry。
 
 ![image-20200505110438254](pic/windows_driver/image-20200505110438254.png)
 
+---
+
+Target Device 怎麼都連不上
+
+d
+
+放棄換虛擬機試試
+
+---
+
+連上Target Device後Host Device顯示3個錯誤
+
+
+
 
 
 ---
 
 # [Home](./Home)
+

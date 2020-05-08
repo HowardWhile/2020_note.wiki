@@ -18,6 +18,10 @@
 
 [chart](./chart)
 
+[windows driver](./windows_driver)
+
+[gitea](./gitea)
+
 ---
 
 [logo](./logo)

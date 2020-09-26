@@ -22,6 +22,8 @@
 
 [gitea](./gitea)
 
+[SSH](./SSH)
+
 ---
 
 [logo](./logo)

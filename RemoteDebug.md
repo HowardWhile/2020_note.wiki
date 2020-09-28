@@ -8,9 +8,11 @@ https://docs.microsoft.com/zh-tw/visualstudio/debugger/remote-debugging-csharp?v
 
 先按這這個頁面提配置好兩台電腦就可以進行遠端debug
 
+---
 
+遠端
 
-遠端安裝工具 VS_RemoteTools.exe
+安裝工具 VS_RemoteTools.exe
 
 https://visualstudio.microsoft.com/zh-hant/downloads/
 
@@ -18,9 +20,29 @@ https://visualstudio.microsoft.com/zh-hant/downloads/
 
 
 
+![image-20200926170835644](pic/RemoteDebug/image-20200926170835644.png)
+
+![image-20200926171123916](pic/RemoteDebug/image-20200926171123916.png)
 
 
 
+記得要開
+
+![image-20200926171158252](pic/RemoteDebug/image-20200926171158252.png)
+
+---
+
+本地端
+
+![image-20200926171341038](pic/RemoteDebug/image-20200926171341038.png)
+
+
+
+![image-20200926171439347](pic/RemoteDebug/image-20200926171439347.png)
+
+---
+
+成功
 
 ![image-20200926163710186](pic/RemoteDebug/image-20200926163710186.png)
 
@@ -28,15 +50,41 @@ https://visualstudio.microsoft.com/zh-hant/downloads/
 
 ## 自動更新程式到遠端的方法
 
-新增一個組態DebugRemote，複制Debug
+新增一個組態DebugRemote，複制上方筆記中提到的Debug組態
 
 ![image-20200926164219784](pic/RemoteDebug/image-20200926164219784.png)
 
+直接輸出到本地的絕對路徑 例如`C:\HOW\DebugRemote\remote_debug\`，這個路徑與遠端的路徑一致。
+
+![image-20200926171630504](pic/RemoteDebug/image-20200926171630504.png)
+
+編寫建制後事件
+
+https://unix.stackexchange.com/questions/374823/how-to-copy-directories-via-ssh
+
+https://alvinalexander.com/linux-unix/how-use-scp-without-password-backups-copy/
+
+https://stackoverflow.com/questions/23080097/command-to-automatically-input-password-for-pscp
+
+![image-20200928103326406](pic/RemoteDebug/image-20200928103326406.png)
+
+```powershell
+pscp -pw ipch -r $(OutDir) ipcha@192.168.43.191:$(OutDir)
+```
+
+```powershell
+# test
+#pscp -pw password -r $(OutDir) User@IP:$(OutDir)
+#pscp -pw ipch -r C:\HOW\DebugRemote\remote_debug ipcha@192.168.43.191:C:\HOW\DebugRemote\remote_debug
+```
+
 ### 在Windows上安裝SSH server
 
+為了要讓pscp指令可以使用
+
+遠端必須安裝SSH Server，本地端使用
+
 https://www.mcclellandlegge.com/2017-02-24-installsshd/
-
-
 
 
 

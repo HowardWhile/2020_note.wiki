@@ -22,7 +22,7 @@
 
 [gitea](./gitea)
 
-[SSH](./SSH)
+[RemoteDebug](./RemoteDebug)
 
 ---
 

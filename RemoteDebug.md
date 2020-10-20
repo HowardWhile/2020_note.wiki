@@ -50,6 +50,8 @@ https://visualstudio.microsoft.com/zh-hant/downloads/
 
 ## 自動更新程式到遠端的方法
 
+### 方法一
+
 新增一個組態DebugRemote，複制上方筆記中提到的Debug組態
 
 ![image-20200926164219784](pic/RemoteDebug/image-20200926164219784.png)
@@ -78,13 +80,31 @@ pscp -pw ipch -r $(OutDir) ipcha@192.168.43.191:$(OutDir)
 #pscp -pw ipch -r C:\HOW\DebugRemote\remote_debug ipcha@192.168.43.191:C:\HOW\DebugRemote\remote_debug
 ```
 
-### 在Windows上安裝SSH server
+#### 在Windows上安裝SSH server
 
 為了要讓pscp指令可以使用
 
 遠端必須安裝SSH Server，本地端使用
 
 https://www.mcclellandlegge.com/2017-02-24-installsshd/
+
+---
+
+### 方法二(這個方法比較簡單)
+
+使用資料夾共用的方法，在遠端電腦上開啟一個共享資料夾如下圖
+
+![image-20201020163838189](pic/RemoteDebug/image-20201020163838189.png)
+
+在本地與遠端都確認可以連接得到`\\IPCHA-PC\Share`
+
+![image-20201020164028590](pic/RemoteDebug/image-20201020164028590.png)
+
+維護建置輸出路徑到對應位置
+
+![image-20201020164113591](pic/RemoteDebug/image-20201020164113591.png)
+
+
 
 
 

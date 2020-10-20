@@ -22,6 +22,8 @@
 
 [gitea](./gitea)
 
+[RemoteDebug](./RemoteDebug)
+
 ---
 
 [logo](./logo)

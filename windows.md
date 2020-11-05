@@ -138,7 +138,11 @@ https://downloadcenter.intel.com/zh-tw/product/65926
 
 
 
+### 開機自動登入到桌面
 
+WinKey + R 鍵，輸入`netplwiz`
+
+![image-20201105154916318](pic/windows/image-20201105154916318.png)
 
 
 

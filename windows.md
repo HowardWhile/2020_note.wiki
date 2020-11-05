@@ -79,5 +79,50 @@ Blank out MBR? (Y/N): n <--- *** 一定要答"NO"(n), 千萬別回答了(Y)!
 
 
 
+### 遇到MSVCP140.dll找不到的錯誤
+
+
+
+### comprot變成滑鼠讓滑鼠亂跑
+
+https://paulhutch.blog/2019/06/24/disable-serial-mouse-detection/
+
+1. Tap the Windows key to begin a start menu search
+2. Start typing **regedit** and when the menu entry for *Registry Editor App* appears
+3. Right click the menu entry and choose **Run as administrator**
+4. When the, *Do you want this app to make changes to your device?*, prompt appears choose the *Yes* button
+5. Go to `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\sermouse`
+6. Since Windows 10 updates will sometimes change this value back to the default, bookmark this entry so you can get back to it easily in the future.
+7. Change the value of the *Start* key from **3 to 4**
+8. Close *Registry Editor* and reboot the PC
+
+
+
+### FileZilla Server 安裝後執行不了
+
+![img](pic/windows/01.jpg)
+
+後來安裝了KB4457144解決
+
+https://www.catalog.update.microsoft.com/Search.aspx?q=KB4457144
+
+
+
+### IPCHA的顯示卡驅動
+
+後來是安裝Intel® 圖形媒體加速器 3600 系列才解決
+
+https://downloadcenter.intel.com/zh-tw/product/65926
+
+
+
+### 開機自動運行
+
+#### 丟到啟動的資料夾
+
+
+
+
+
 # [Home](./Home)
 

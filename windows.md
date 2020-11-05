@@ -23,8 +23,14 @@ Windows Embedded Standard 7 沒有更新序號的程式 slui.exe 所以既使有
 直接打指令更新序號
 
 ```powershell
+slmgr /upk
 # slmgr.vbs /ipk XGY72-BRBBT-FF8MH-2GG8H-W7KCW
 slmgr.vbs /ipk <key>
+
+slmgr /skms kms.03k.org
+slmgr /ato
+slmgr /xpr
+
 ```
 
 
@@ -108,6 +114,12 @@ https://www.catalog.update.microsoft.com/Search.aspx?q=KB4457144
 
 
 
+### FileZilla Server Interface開機後不想一直開啟
+
+![image-20201105103444354](pic/windows/image-20201105103444354.png)
+
+
+
 ### IPCHA的顯示卡驅動
 
 後來是安裝Intel® 圖形媒體加速器 3600 系列才解決
@@ -116,9 +128,15 @@ https://downloadcenter.intel.com/zh-tw/product/65926
 
 
 
-### 開機自動運行
+### 開機自動運行需要管理員權限的程式
 
-#### 丟到啟動的資料夾
+把程式的捷徑放到start -> all program -> Startup的資料夾
+
+把執行前詢問提示關閉
+
+![image-20201105104114674](pic/windows/image-20201105104114674.png)
+
+
 
 
 
